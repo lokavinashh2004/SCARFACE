@@ -1,3 +1,6 @@
+
+> **STORY CHANGE (2026-12-27, owner):** Scar does NOT get his facial scar in Part 6. The Shot 5 slash/scar-origin beat is REMOVED. Instead Scar arrives, holds dying Senthil, and cries for his brother's death. Senthil still dies before revealing Velu's betrayal ("Namma koodave..."). Scar remains scar-free through Part 6; scar origin is postponed/not in this episode.
+
 # SCARFACE — Complete Handoff Pack v2, under 25 MB (updated 2026-12-26)
 
 Upload this whole ZIP to another Muse account, then paste the copy-paste prompt at the bottom of this file. Everything needed to continue the series and build Part 6 is inside. The owner communicates in Tanglish (Tamil in English letters) and calls Muse "machi" — reply in Tanglish.

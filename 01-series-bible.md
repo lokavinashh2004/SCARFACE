@@ -1,3 +1,6 @@
+
+> **STORY CHANGE (2026-12-27, owner):** Scar does NOT get his facial scar in Part 6. The Shot 5 slash/scar-origin beat is REMOVED. Instead Scar arrives, holds dying Senthil, and cries for his brother's death. Senthil still dies before revealing Velu's betrayal ("Namma koodave..."). Scar remains scar-free through Part 6; scar origin is postponed/not in this episode.
+
 # SCARFACE — Series Bible (updated 2026-12-26, v2)
 
 Tamil AI Reel/Shorts series. Realistic cinematic CGI, anthropomorphic animal gangster universe, vertical 9:16, Tamil dialogue, original Tamil gangster BGM. Owner communicates in Tanglish and calls Muse "machi"; reply in Tanglish. Workflow: owner gives story -> shot-by-shot script -> owner approves -> generate 720x1280 -> deliver small fast-start preview first, then final. Poster in red/rusty/steel template every episode. Cliffhanger + "WAIT FOR PART X" end text.

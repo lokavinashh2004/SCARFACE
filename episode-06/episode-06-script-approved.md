@@ -1,3 +1,6 @@
+
+> **STORY CHANGE (2026-12-27, owner):** Scar does NOT get his facial scar in Part 6. The Shot 5 slash/scar-origin beat is REMOVED. Instead Scar arrives, holds dying Senthil, and cries for his brother's death. Senthil still dies before revealing Velu's betrayal ("Namma koodave..."). Scar remains scar-free through Part 6; scar origin is postponed/not in this episode.
+
 # SCARFACE – PART 6: Raththa Dhrogam
 Duration: 75–90 seconds
 Atmosphere: Dark night, intense action, thunder and rain.

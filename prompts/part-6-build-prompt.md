@@ -1,3 +1,6 @@
+
+> **STORY CHANGE (2026-12-27, owner):** Scar does NOT get his facial scar in Part 6. The Shot 5 slash/scar-origin beat is REMOVED. Instead Scar arrives, holds dying Senthil, and cries for his brother's death. Senthil still dies before revealing Velu's betrayal ("Namma koodave..."). Scar remains scar-free through Part 6; scar origin is postponed/not in this episode.
+
 # Part 6 build brief — Raththa Dhrogam (approved, build from Shot 1)
 
 Owner approved this script. Poster and upload text already done in episode-06/ — do not redo them unless owner asks. Build 80-85s vertical 9:16: 720x1280 final (episode-06-final.mp4) + 540x960 fast-start preview (episode-06-preview.mp4), deliver preview first. Exact script: episode-06/episode-06-script-approved.md. Dialogues exact as below, natural Tamil pronunciation, do not change wording.
